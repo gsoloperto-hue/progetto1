@@ -1,0 +1,15 @@
+[project]
+name="progetto1-example"
+readme= "README:MD"
+version="0.1.0"
+requires-python= ">=3.11"
+authors=[{name="Giorgia Soloperto"}]
+
+dependencies = [
+    "torch >= 2.3.0",
+    "torchvision >= 0.18.0",
+    "numpy >= 1.26.0",
+    "tqdm >= 4.66.0",
+    "pyyaml >= 6.0.0",
+    "Pillow >= 10.0.0"
+]
